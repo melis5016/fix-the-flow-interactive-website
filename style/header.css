@@ -1,0 +1,61 @@
+header{ /* ik wrap hier alles in de header selector omdat ik wil dat deze code alleen met de header dingen doet. Ik wil vijvoorbeeld geen andere details/summary elementen aanpassen */
+    /* de url naar de styleguide css hoeft blijkbaar maar 1 keer benoemd te worden. cool! */
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    @media (min-width: 500px){
+        justify-content: flex-start;
+    }
+
+    .skiplink{
+        position: absolute;
+        left: 50%;
+
+        transform: translateY(-300%);
+
+        &:focus {
+            transform: translateY(-100%)
+        }
+    }
+    
+
+    summary{
+        transition-duration: .2s;
+        &::marker {
+            content: ""; /* haal het driehaokje/pijltje weg */
+        }
+
+        @media (min-width: 500px) {
+            
+            display: none; /* haal het hamburgermenu-icoon weg op desktop*/
+        }
+    }
+
+        ::details-content{ /* het details-element (wat er in zit, tenminste) */
+            position: absolute;
+            right: var(--spacing-sm);
+
+            @media (min-width: 500px) {
+                position: static;
+                content-visibility: visible;/* altijd zichtbaar op grote schermen*/
+            }
+        }
+
+    nav{
+        display: flex;
+        flex-direction: column;
+        background-color: var(--bg-1);
+        border: 2px solid #1F4ED8;
+        border-radius: var(--rounded-md);
+        padding: var(--spacing-md);
+        gap: var(--spacing-lg);
+
+        @media (min-width: 500px) {
+            flex-direction: row;
+            background-color: unset;
+            border: unset;
+        }
+    }
+}

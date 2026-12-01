@@ -1,0 +1,86 @@
+body {
+    max-width: 90vw;
+    margin: auto;
+
+    @media (min-width: 70em) {
+        max-width: 65em;
+    }
+}
+
+svg{
+    @media (prefers-color-scheme: dark) {
+        filter: invert(100%);
+    }
+}
+
+h1 span{
+    color: var(--accent);
+    color-scheme: dark; /* gebruik de accentkleur van de dark theme, dat staat netter dan gewoon de kleur hier neerzetten. Daarbij verandert het mee mochten er veranderingen gemaakt wordenaan de styleguide */
+}
+
+main {
+    display: grid;
+    gap: var(--spacing-lg);
+    justify-items: center;
+
+    grid-template-areas:
+    "intro"
+    "iconen"
+    "illus";
+
+    @media(min-width: 65em){
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: 
+        "intro intro"
+        "iconen illus";
+    }
+}
+
+.intro{
+    grid-area: intro;
+    max-width: 30em;
+
+    display: grid;
+    justify-items: center;
+
+    @media (min-width: 65em){
+        max-width: 40em;
+    }
+}
+
+.iconen{
+    grid-area: iconen;
+}
+
+.illus{
+    grid-area: illus;
+}
+
+section {
+    padding-inline: 2rem;
+    padding-block-end: var(--spacing-md)
+
+    
+}
+
+.recent{
+
+    width: 100%;
+    max-width: 30em;
+    ul{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    li{
+        list-style: "";
+    }
+
+    svg{
+            height: 100px;
+    }   
+
+    img {
+        width: 100%;
+    }
+}
