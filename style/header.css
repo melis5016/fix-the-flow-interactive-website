@@ -19,6 +19,12 @@ header{ /* ik wrap hier alles in de header selector omdat ik wil dat deze code a
             transform: translateY(-100%)
         }
     }
+
+    svg{
+        @media (prefers-color-scheme: dark) {
+            filter: invert(100%);
+        }
+    }
     
 
     summary{

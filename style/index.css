@@ -7,9 +7,9 @@ body {
     }
 }
 
-svg{
+main path {
     @media (prefers-color-scheme: dark) {
-        filter: invert(100%);
+        fill: var(--fg-1);
     }
 }
 
