@@ -1,4 +1,12 @@
-.iconList li{ /* TODO: pak straks li'tjes binnen een specifieke class */
+.iconList li{
     width: 8em;
     list-style-type: "";
+    background-color: var(--bg-1);
+    padding: var(--spacing-md);
+
+    svg{
+        background-color: var(--fg-1);
+        border-radius: var(--rounded-sm);
+    }
 }
+
