@@ -1,0 +1,8 @@
+body {
+    max-width: 90vw;
+    margin: auto;
+
+    @media (min-width: 70em) {
+        max-width: 65em;
+    }
+}
