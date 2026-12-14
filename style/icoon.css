@@ -1,0 +1,29 @@
+ul {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+li{
+    width: 8em;
+    list-style-type: "";
+    background-color: var(--bg-1);
+    padding: var(--spacing-md);
+
+    svg{
+        color-scheme: light;
+        background-color: var(--bg-0);
+        border-radius: var(--rounded-sm);
+    }
+    &:last-of-type{
+        svg{
+            color-scheme: dark;
+            background-color: var(--bg-0);
+            fill: var(--fg-0)
+            
+        }
+    }
+
+}
+
+
+
