@@ -10,7 +10,8 @@ ul {
     padding: var(--spacing-md);
 
     svg{
-        background-color: var(--fg-1);
+        color-scheme: light;
+        background-color: var(--bg-0);
         border-radius: var(--rounded-sm);
     }
 }
