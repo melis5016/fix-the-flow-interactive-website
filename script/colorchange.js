@@ -3,7 +3,9 @@
 const colour = document.querySelector(".colourInput");
 const icons = document.querySelectorAll(".iconList path");
 
-sessionStorage.setItem("colour", colour.value);
+// zorg dat een eventueel eerder geselecteerde kleur behouden blijft
+colour.value = sessionStorage.getItem("colour");
+colourSvgs();
 
 // 2. wacht tot er verandering is in de color input met de "input" event. Op deze manier kan de gebruiker meteen zien hoe de kleur eruitziet voor de iconen
 
