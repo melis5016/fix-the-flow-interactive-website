@@ -1,15 +1,28 @@
 main{
-    max-width: 90%;
-    margin-left: auto;
+    display: flex;
+    flex-direction: column;
 }
 
 ul {
-    display: flex;
-    flex-wrap: wrap;
+    max-width: 90vw;
+    padding: 0;
+    align-self: center;
+    width: fit-content;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+
+    @media(min-width: 55em){
+        grid-template-columns: unset;
+        display: flex;
+        
+    }
 }
 
 li{
-    width: 8em;
+    /* min-width: 6em; */
+    width: clamp(3rem, 2.769rem + 23.077vw, 9rem);
     list-style-type: "";
     background-color: var(--bg-1);
     padding: var(--spacing-md);
@@ -24,6 +37,10 @@ li{
         svg{
             color-scheme: dark;
         }
+    }
+
+    @media(min-width: 27em){
+        width: 12em;
     }
 
 }
