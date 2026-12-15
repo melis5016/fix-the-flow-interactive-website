@@ -1,3 +1,8 @@
+main{
+    max-width: 90%;
+    margin-left: auto;
+}
+
 ul {
     display: flex;
     flex-wrap: wrap;
@@ -13,13 +18,11 @@ li{
         color-scheme: light;
         background-color: var(--bg-0);
         border-radius: var(--rounded-sm);
+        fill: var(--fg-0);    
     }
     &:last-of-type{
         svg{
             color-scheme: dark;
-            background-color: var(--bg-0);
-            fill: var(--fg-0)
-            
         }
     }
 
