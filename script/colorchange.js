@@ -3,6 +3,8 @@
 const colour = document.querySelector(".colourInput");
 const icons = document.querySelectorAll(".iconList path");
 
+sessionStorage.setItem("colour", colour.value);
+
 // 2. wacht tot er verandering is in de color input met de "input" event. Op deze manier kan de gebruiker meteen zien hoe de kleur eruitziet voor de iconen
 
 colour.addEventListener("input", colourSvgs);
@@ -14,4 +16,6 @@ function colourSvgs(){
     icons.forEach(icon => {
         icon.setAttribute("fill", colour.value);
     });
+    //zet trouwens ook de kleur in sessionStorage, dan kunnen we er op de detailpagina bij
+    sessionStorage.setItem("colour", colour.value);
 }
