@@ -26,7 +26,10 @@ Er is voor iedere pagina een aparte stylesheet. Daarnaast is er een aparte style
 
 De comments in de css zijn er vooral om uit te leggen waarom bepaalde keuzes zijn gemaakt, of wat dat stukje css precies doet.
 
-Verder is er css nesting toegepast op zo'n manier dat het overzichtelijk blijft. De HTML structuur is niet overgenomen in css selectors
+Verder is er css nesting toegepast op zo'n manier dat het overzichtelijk blijft. De HTML structuur is niet overgenomen in css selectors.
+
+De website is trouwens responsive (genoeg)! Het is te gebruiken op laptop en mobile, met of zonder muis, op light of dark mode :]
+
 
 ### JS
 
