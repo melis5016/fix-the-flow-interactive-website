@@ -18,8 +18,19 @@ https://melis5016.github.io/fix-the-flow-interactive-website/index.html
 
 ## Kenmerken
 <!-- Bij Kenmerken staat welke technieken zijn gebruikt en hoe. Wat is de HTML structuur? Wat zijn de belangrijkste dingen in CSS? Wat is er met JS gedaan en hoe? -->
+### HTML 
+In de HTML heb ik mijn best gedaan om semantisch correct te blijven. De scripts staan in de head met een defer en de svg's zijn allemaal inline
 
+### CSS
+Er is voor iedere pagina een aparte stylesheet. Daarnaast is er een aparte stylesheet voor de header omdat die vaak wordt hergebruikt. Ook bestaat er naast de gezmalijke stylesheet van het team een global.css: deze regels gebruik ik voor iedere pagina.
 
+De comments in de css zijn er vooral om uit te leggen waarom bepaalde keuzes zijn gemaakt, of wat dat stukje css precies doet.
+
+Verder is er css nesting toegepast op zo'n manier dat het overzichtelijk blijft. De HTML structuur is niet overgenomen in css selectors
+
+### JS
+
+In de JavaScript is het driestappenplan van FDND aangehouden. Daarom zijn de comments in deze bestanden genummerd. Ook is er geprobeerd om de namen van functies en variabelen zo logisch, duidelijk en uniform mogelijk te maken.
 
 ## Bronnen
 
